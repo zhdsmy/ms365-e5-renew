@@ -1,5 +1,7 @@
 # ms365-e5-renew
 
+[![CI](https://github.com/zhdsmy/ms365-e5-renew/actions/workflows/ci.yml/badge.svg)](https://github.com/zhdsmy/ms365-e5-renew/actions/workflows/ci.yml)
+
 [English](README.md) | 简体中文
 
 按随机间隔调用 Microsoft Graph，保持 Microsoft 365 E5 开发者租户活跃。采用单个静态编译的 Go 二进制文件并内嵌 Web 状态页，用于替代闭源 .NET 应用 `Microsoft365_E5_Renew_X`。
@@ -59,7 +61,7 @@ HTTP API 契约见 [docs/api.md](docs/api.md)，前端开发说明见 [web/READM
 ```sh
 # 先构建前端（见 web/README.zh-CN.md），再编译 Go 二进制：
 CGO_ENABLED=0 go build -trimpath \
-  -ldflags "-s -w -X main.version=1.0.0 -X main.commit=$(git rev-parse --short HEAD)" \
+  -ldflags "-s -w -X main.version=$(git describe --tags --always | sed 's/^v//') -X main.commit=$(git rev-parse --short HEAD)" \
   -o bin/ms365-e5-renew ./cmd/ms365-e5-renew
 
 cp config.example.yaml config.yaml   # 填写 admin_token 和 encryption_key

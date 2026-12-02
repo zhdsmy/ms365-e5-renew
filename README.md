@@ -1,5 +1,7 @@
 # ms365-e5-renew
 
+[![CI](https://github.com/zhdsmy/ms365-e5-renew/actions/workflows/ci.yml/badge.svg)](https://github.com/zhdsmy/ms365-e5-renew/actions/workflows/ci.yml)
+
 English | [简体中文](README.zh-CN.md)
 
 Keeps Microsoft 365 E5 developer tenants active by calling Microsoft Graph on a random schedule. A single static Go binary with an embedded web status page, replacing the closed-source .NET application `Microsoft365_E5_Renew_X`.
@@ -59,7 +61,7 @@ Back up `ENCRYPTION_KEY` together with the database (see [Data and Backups](#dat
 ```sh
 # Build the frontend first (see web/README.md), then build the binary:
 CGO_ENABLED=0 go build -trimpath \
-  -ldflags "-s -w -X main.version=1.0.0 -X main.commit=$(git rev-parse --short HEAD)" \
+  -ldflags "-s -w -X main.version=$(git describe --tags --always | sed 's/^v//') -X main.commit=$(git rev-parse --short HEAD)" \
   -o bin/ms365-e5-renew ./cmd/ms365-e5-renew
 
 cp config.example.yaml config.yaml   # set admin_token and encryption_key

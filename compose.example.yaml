@@ -1,11 +1,11 @@
 services:
   ms365-e5-renew:
-    image: domizhang/ms365-e5-renew:1.0.0
+    image: domizhang/ms365-e5-renew:1.0.1
     # To build from source instead, replace the image line with:
     # build:
     #   context: .
     #   args:
-    #     VERSION: "1.0.0"
+    #     VERSION: "1.0.1"
     #     COMMIT: ""  # short git commit shown next to the version, e.g. from `git rev-parse --short HEAD`
     restart: unless-stopped
     stop_grace_period: 40s
