@@ -1,0 +1,8 @@
+# Built-in configuration of the Docker image, at /config/config.yaml.
+# Values come from environment variables. Accounts are added in the web UI.
+# To change other settings, mount your own file over /config/config.yaml
+# (see config.example.yaml).
+listen: 0.0.0.0:8080
+admin_token: ${ADMIN_TOKEN}
+encryption_key: ${ENCRYPTION_KEY}
+database: /data/ms365-e5-renew.db

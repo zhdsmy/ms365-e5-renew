@@ -1,0 +1,30 @@
+{
+  "comment": "Made by web/src/lib/seal.ts and sealNoble.ts. Checked by TestBrowserSealedVectors.",
+  "private_key": "0kEqHpDKkWH-Ee3tH4MZSHr0GsLzpx9m4esxtfXTxnM",
+  "kid": "vectorKid012",
+  "public_key": "BDUOa3Oma7E8RvapwE6qXInMeo3qC_eYUAZMJiRojlXS4_GCaBbPVmtpyPGRgjG72SgOeGe4f16U5sisuMB2Vos",
+  "cases": [
+    {
+      "impl": "webcrypto",
+      "name": "main",
+      "secret": "p@ss wörd 密码 ",
+      "sealed": {
+        "kid": "vectorKid012",
+        "epk": "BFJ_SU9c6f0HOMbs5vZbAm1dRS4FUYMIe9cZq9cZZcg1g0xYs45aFrJAf5chq6B33TMG7xkTSMV3RskvL_5QDgs",
+        "iv": "wUJZFIxIIoqF_cdf",
+        "ct": "1xkt-zp4yZB7tj3usDfcLVxr-ScfxEgkxv8ScrgGZuW3Hw"
+      }
+    },
+    {
+      "impl": "noble",
+      "name": "renew-2",
+      "secret": "p@ss wörd 密码 ",
+      "sealed": {
+        "kid": "vectorKid012",
+        "epk": "BLybpFo6f9HPaaNoWwUlD1x6MnXHqm5oCOn9HwLlzMfyM5p0Kzs2r5R_ePie_x2tvUPsJasPgvuVDn8i21hOzcA",
+        "iv": "KiieNe4T8N-ipGcw",
+        "ct": "0xYC7JZBT3Ts--KmTWriDz4bixFDDB5oX_KscbGnQZC_WA"
+      }
+    }
+  ]
+}

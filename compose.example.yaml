@@ -1,0 +1,32 @@
+services:
+  ms365-e5-renew:
+    image: domizhang/ms365-e5-renew:1.0.0
+    # To build from source instead, replace the image line with:
+    # build:
+    #   context: .
+    #   args:
+    #     VERSION: "1.0.0"
+    #     COMMIT: ""  # short git commit shown next to the version, e.g. from `git rev-parse --short HEAD`
+    restart: unless-stopped
+    stop_grace_period: 40s
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      TZ: Asia/Shanghai
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?set ADMIN_TOKEN in .env}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:?set ENCRYPTION_KEY in .env}
+    volumes:
+      - ms365_data:/data
+      # The image's built-in config uses the variables above. To change other
+      # settings, copy config.example.yaml to config.yaml and mount it:
+      # - ./config.yaml:/config/config.yaml:ro
+    # No ports are published by default. Put the container behind a reverse proxy
+    # on a shared Docker network, or uncomment below for loopback-only access:
+    # ports:
+    #   - "127.0.0.1:8080:8080"
+
+volumes:
+  ms365_data:

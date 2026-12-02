@@ -1,0 +1,81 @@
+{
+  "version": "0.1.0",
+  "commit": "a1b2c3d",
+  "started_at": "2026-11-30T08:00:12Z",
+  "now": "2026-11-30T15:02:10Z",
+  "timezone": "Asia/Shanghai",
+  "today": {
+    "rounds": 5,
+    "requests": 85,
+    "ok": 82,
+    "rejected": 0,
+    "transient": 3
+  },
+  "yesterday": {
+    "rounds": 61,
+    "requests": 1094,
+    "ok": 1071,
+    "rejected": 0,
+    "transient": 23
+  },
+  "accounts": [
+    {
+      "name": "main",
+      "username": "ad***@contoso.onmicrosoft.com",
+      "auth": "password",
+      "state": "idle",
+      "next_run_at": "2026-11-30T15:08:17Z",
+      "last_round": {
+        "id": 58,
+        "started_at": "2026-11-30T14:43:44Z",
+        "finished_at": "2026-11-30T14:44:15Z",
+        "requests": 18,
+        "ok": 16,
+        "rejected": 0,
+        "transient": 2,
+        "token_error": null
+      },
+      "pause": null,
+      "today": {
+        "rounds": 4,
+        "requests": 85,
+        "ok": 82,
+        "rejected": 0,
+        "transient": 3
+      }
+    },
+    {
+      "name": "backup",
+      "username": "op***@fabrikam.onmicrosoft.com",
+      "auth": "client_secret",
+      "state": "paused",
+      "next_run_at": null,
+      "last_round": {
+        "id": 12,
+        "started_at": "2026-11-30T09:12:05Z",
+        "finished_at": "2026-11-30T09:12:07Z",
+        "requests": 0,
+        "ok": 0,
+        "rejected": 0,
+        "transient": 0,
+        "token_error": {
+          "code": "AADSTS7000215",
+          "reason": "Incorrect client secret"
+        }
+      },
+      "pause": {
+        "code": "AADSTS7000215",
+        "reason": "Incorrect client secret",
+        "since": "2026-11-30T09:12:07Z",
+        "auto_resume_at": "2026-12-01T09:12:07Z"
+      },
+      "today": {
+        "rounds": 1,
+        "requests": 0,
+        "ok": 0,
+        "rejected": 0,
+        "transient": 0
+      }
+    }
+  ]
+}

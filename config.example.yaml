@@ -1,0 +1,41 @@
+# Example configuration for ms365-e5-renew.
+# Copy to config.yaml and supply secrets via environment variables.
+# Accounts are not set here: add them in the web UI. They are saved,
+# with passwords and client secrets encrypted, in the database file.
+
+# HTTP server address. Defaults to 127.0.0.1:8080.
+# Binding a non-loopback address (such as 0.0.0.0:8080 in Docker) requires admin_token.
+listen: 0.0.0.0:8080
+
+# Bearer token protecting all /api/* routes except /api/health.
+admin_token: ${ADMIN_TOKEN}
+
+# Encrypts the passwords and client secrets saved in the database. Required,
+# at least 32 characters, e.g. from `openssl rand -hex 32`. Keep it with your
+# backups: without it the saved accounts cannot be read and must be added again.
+encryption_key: ${ENCRYPTION_KEY}
+
+# IANA time zone for today/yesterday counter rollovers (defaults to TZ env, else UTC).
+timezone: Asia/Shanghai
+
+# SQLite database with accounts, schedule, pause state, round history and the
+# settings saved in the web UI. Its directory also holds the -wal and -shm files.
+# On the first start, accounts.json, state.json and notify.json of earlier
+# releases in this directory are imported and renamed to *.imported.
+database: /data/ms365-e5-renew.db
+
+# Random delay between rounds per account: uniform [interval_min, interval_max).
+interval_min: 1000s
+interval_max: 2000s
+
+# Base delay before an automatic pause runs one auto-resume probe.
+# Consecutive failed probes back off as resume_after * 2^(n-1), capped at 7 days.
+resume_after: 24h
+
+# Maximum concurrent Graph requests inside one round.
+concurrency: 8
+
+# Optional notifications sent on automatic pause, successful auto-resume, and failed auto-resume.
+# Initial value only: after the first save in the web UI, the saved settings in the database are used.
+notify:
+  # bark_url: ${BARK_URL}

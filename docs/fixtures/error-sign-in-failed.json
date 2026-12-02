@@ -1,0 +1,7 @@
+{
+  "error": "sign_in_failed",
+  "message": "AADSTS50126: Incorrect username or password",
+  "params": {
+    "code": "AADSTS50126"
+  }
+}

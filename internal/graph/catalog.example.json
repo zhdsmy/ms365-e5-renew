@@ -1,0 +1,9 @@
+[
+  {"id": 1, "path": "/me", "method": "GET", "permission": "User.Read.All"},
+  {"id": 2, "path": "/me/mailboxSettings", "method": "GET", "app_only": true, "permission": "MailboxSettings.Read"},
+  {"id": 3, "path": "/me/events", "method": "GET", "app_only": true, "permission": "Calendars.Read"},
+  {"id": 4, "path": "/me/drive", "method": "GET", "app_only": true, "permission": "Files.Read.All"},
+  {"id": 5, "path": "/me/transitiveMemberOf", "method": "GET", "app_only": true, "permission": "Directory.Read.All"},
+  {"id": 6, "path": "/organization", "method": "GET", "app_only": true, "permission": "Directory.Read.All"},
+  {"id": 7, "path": "/sites/root", "method": "GET", "app_only": true, "permission": "Sites.Read.All"}
+]

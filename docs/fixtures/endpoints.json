@@ -1,0 +1,24 @@
+{
+  "source": "example",
+  "counts": {
+    "password": 7,
+    "client_secret": 6
+  },
+  "permissions": {
+    "password": [
+      "Calendars.Read",
+      "Directory.Read.All",
+      "Files.Read.All",
+      "MailboxSettings.Read",
+      "Sites.Read.All",
+      "User.Read.All"
+    ],
+    "client_secret": [
+      "Calendars.Read",
+      "Directory.Read.All",
+      "Files.Read.All",
+      "MailboxSettings.Read",
+      "Sites.Read.All"
+    ]
+  }
+}

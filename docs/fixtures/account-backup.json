@@ -1,0 +1,174 @@
+{
+  "account": {
+    "name": "backup",
+    "username": "op***@fabrikam.onmicrosoft.com",
+    "auth": "client_secret",
+    "state": "paused",
+    "next_run_at": null,
+    "last_round": {
+      "id": 12,
+      "started_at": "2026-11-30T09:12:05Z",
+      "finished_at": "2026-11-30T09:12:07Z",
+      "requests": 0,
+      "ok": 0,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": {
+        "code": "AADSTS7000215",
+        "reason": "Incorrect client secret"
+      }
+    },
+    "pause": {
+      "code": "AADSTS7000215",
+      "reason": "Incorrect client secret",
+      "since": "2026-11-30T09:12:07Z",
+      "auto_resume_at": "2026-12-01T09:12:07Z"
+    },
+    "today": {
+      "rounds": 1,
+      "requests": 0,
+      "ok": 0,
+      "rejected": 0,
+      "transient": 0
+    }
+  },
+  "last_round": {
+    "id": 12,
+    "started_at": "2026-11-30T09:12:05Z",
+    "finished_at": "2026-11-30T09:12:07Z",
+    "requests": 0,
+    "ok": 0,
+    "rejected": 0,
+    "transient": 0,
+    "token_error": {
+      "code": "AADSTS7000215",
+      "reason": "Incorrect client secret"
+    },
+    "results": []
+  },
+  "recent_rounds": [
+    {
+      "id": 12,
+      "started_at": "2026-11-30T09:12:05Z",
+      "finished_at": "2026-11-30T09:12:07Z",
+      "requests": 0,
+      "ok": 0,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": {
+        "code": "AADSTS7000215",
+        "reason": "Incorrect client secret"
+      }
+    },
+    {
+      "id": 11,
+      "started_at": "2026-11-30T08:48:17Z",
+      "finished_at": "2026-11-30T08:48:29Z",
+      "requests": 12,
+      "ok": 12,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": null
+    },
+    {
+      "id": 10,
+      "started_at": "2026-11-30T08:18:42Z",
+      "finished_at": "2026-11-30T08:18:54Z",
+      "requests": 15,
+      "ok": 15,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": null
+    },
+    {
+      "id": 9,
+      "started_at": "2026-11-30T07:59:27Z",
+      "finished_at": "2026-11-30T07:59:39Z",
+      "requests": 24,
+      "ok": 24,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": null
+    }
+  ],
+  "endpoint_stats": [
+    {
+      "endpoint": 1,
+      "permission": "User.Read.All",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 641,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T08:48:17Z"
+    },
+    {
+      "endpoint": 2,
+      "permission": "User.Read.All",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 500,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T08:48:17Z"
+    },
+    {
+      "endpoint": 3,
+      "permission": "User.Read.All",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 289,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T08:48:17Z"
+    },
+    {
+      "endpoint": 5,
+      "permission": "Sites.Read.All",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 465,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T08:48:17Z"
+    },
+    {
+      "endpoint": 6,
+      "permission": "Sites.Read.All",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 270,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T08:48:17Z"
+    },
+    {
+      "endpoint": 7,
+      "permission": "Sites.Read.All",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 592,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T08:48:17Z"
+    }
+  ]
+}

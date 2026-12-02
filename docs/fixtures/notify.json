@@ -1,0 +1,29 @@
+{
+  "source": "saved",
+  "locale": "en",
+  "global": {
+    "bark": { "set": true, "hint": "api.day.app/…3xQz", "enabled": true },
+    "telegram": { "set": true, "token_hint": "…Zx9k", "chat_id": "123456789", "api_url": "", "enabled": true },
+    "events": { "paused": true, "resumed": true, "resume_failed": true }
+  },
+  "accounts": [
+    {
+      "name": "main",
+      "mode": "inherit",
+      "target": {
+        "bark": { "set": false, "hint": "", "enabled": true },
+        "telegram": { "set": false, "token_hint": "", "chat_id": "", "api_url": "", "enabled": true },
+        "events": { "paused": false, "resumed": false, "resume_failed": false }
+      }
+    },
+    {
+      "name": "backup",
+      "mode": "custom",
+      "target": {
+        "bark": { "set": true, "hint": "api.day.app/…a9f2", "enabled": true },
+        "telegram": { "set": false, "token_hint": "", "chat_id": "", "api_url": "", "enabled": true },
+        "events": { "paused": true, "resumed": false, "resume_failed": true }
+      }
+    }
+  ]
+}

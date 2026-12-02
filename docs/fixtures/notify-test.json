@@ -1,0 +1,6 @@
+{
+  "results": [
+    { "channel": "bark", "ok": true, "status": 200, "error": "", "detail": "" },
+    { "channel": "telegram", "ok": false, "status": 400, "error": "HTTP 400", "detail": "Bad Request: chat not found" }
+  ]
+}

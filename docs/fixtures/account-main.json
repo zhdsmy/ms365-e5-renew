@@ -1,0 +1,499 @@
+{
+  "account": {
+    "name": "main",
+    "username": "ad***@contoso.onmicrosoft.com",
+    "auth": "password",
+    "state": "idle",
+    "next_run_at": "2026-11-30T15:08:17Z",
+    "last_round": {
+      "id": 58,
+      "started_at": "2026-11-30T14:43:44Z",
+      "finished_at": "2026-11-30T14:44:15Z",
+      "requests": 18,
+      "ok": 16,
+      "rejected": 0,
+      "transient": 2,
+      "token_error": null
+    },
+    "pause": null,
+    "today": {
+      "rounds": 4,
+      "requests": 85,
+      "ok": 82,
+      "rejected": 0,
+      "transient": 3
+    }
+  },
+  "last_round": {
+    "id": 58,
+    "started_at": "2026-11-30T14:43:44Z",
+    "finished_at": "2026-11-30T14:44:15Z",
+    "requests": 18,
+    "ok": 16,
+    "rejected": 0,
+    "transient": 2,
+    "token_error": null,
+    "results": [
+      {
+        "endpoint": 21,
+        "permission": "Mail.Read",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 323
+      },
+      {
+        "endpoint": 10,
+        "permission": "Calendars.Read",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 672
+      },
+      {
+        "endpoint": 26,
+        "permission": "Contacts.Read",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 365
+      },
+      {
+        "endpoint": 34,
+        "permission": "Tasks.ReadWrite",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 1308
+      },
+      {
+        "endpoint": 2,
+        "permission": "User.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 1049
+      },
+      {
+        "endpoint": 3,
+        "permission": "User.Read.All",
+        "method": "GET",
+        "status": 504,
+        "outcome": "transient",
+        "code": "UnknownError",
+        "elapsed_ms": 8021
+      },
+      {
+        "endpoint": 27,
+        "permission": "MailboxSettings.Read",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 1338
+      },
+      {
+        "endpoint": 18,
+        "permission": "Files.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 433
+      },
+      {
+        "endpoint": 4,
+        "permission": "User.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 637
+      },
+      {
+        "endpoint": 12,
+        "permission": "Calendars.Read",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 1373
+      },
+      {
+        "endpoint": 19,
+        "permission": "Files.ReadWrite.All",
+        "method": "PUT",
+        "status": 201,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 306
+      },
+      {
+        "endpoint": 30,
+        "permission": "Group.Read.All",
+        "method": "GET",
+        "status": 0,
+        "outcome": "transient",
+        "code": "timeout",
+        "elapsed_ms": 30000
+      },
+      {
+        "endpoint": 17,
+        "permission": "Files.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 1379
+      },
+      {
+        "endpoint": 7,
+        "permission": "Sites.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 992
+      },
+      {
+        "endpoint": 23,
+        "permission": "Mail.Read",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 281
+      },
+      {
+        "endpoint": 29,
+        "permission": "Group.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 632
+      },
+      {
+        "endpoint": 14,
+        "permission": "BookingsAppointment.ReadWrite.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 275
+      },
+      {
+        "endpoint": 28,
+        "permission": "Sites.Read.All",
+        "method": "GET",
+        "status": 200,
+        "outcome": "ok",
+        "code": "",
+        "elapsed_ms": 1320
+      }
+    ]
+  },
+  "recent_rounds": [
+    {
+      "id": 58,
+      "started_at": "2026-11-30T14:43:44Z",
+      "finished_at": "2026-11-30T14:44:15Z",
+      "requests": 18,
+      "ok": 16,
+      "rejected": 0,
+      "transient": 2,
+      "token_error": null
+    },
+    {
+      "id": 57,
+      "started_at": "2026-11-30T14:12:25Z",
+      "finished_at": "2026-11-30T14:12:41Z",
+      "requests": 25,
+      "ok": 25,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": null
+    },
+    {
+      "id": 56,
+      "started_at": "2026-11-30T13:50:49Z",
+      "finished_at": "2026-11-30T13:51:23Z",
+      "requests": 12,
+      "ok": 11,
+      "rejected": 0,
+      "transient": 1,
+      "token_error": null
+    },
+    {
+      "id": 55,
+      "started_at": "2026-11-30T13:31:42Z",
+      "finished_at": "2026-11-30T13:31:57Z",
+      "requests": 30,
+      "ok": 30,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": null
+    },
+    {
+      "id": 54,
+      "started_at": "2026-11-30T13:05:18Z",
+      "finished_at": "2026-11-30T13:05:45Z",
+      "requests": 16,
+      "ok": 16,
+      "rejected": 0,
+      "transient": 0,
+      "token_error": null
+    },
+    {
+      "id": 53,
+      "started_at": "2026-11-30T12:39:05Z",
+      "finished_at": "2026-11-30T12:39:24Z",
+      "requests": 22,
+      "ok": 21,
+      "rejected": 0,
+      "transient": 1,
+      "token_error": null
+    }
+  ],
+  "endpoint_stats": [
+    {
+      "endpoint": 2,
+      "permission": "User.Read.All",
+      "method": "GET",
+      "calls": 6,
+      "ok": 6,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 314,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 3,
+      "permission": "User.Read.All",
+      "method": "GET",
+      "calls": 5,
+      "ok": 4,
+      "rejected": 0,
+      "transient": 1,
+      "avg_ms": 601,
+      "last_status": 504,
+      "last_code": "UnknownError",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 4,
+      "permission": "User.Read.All",
+      "method": "GET",
+      "calls": 5,
+      "ok": 5,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 544,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 7,
+      "permission": "Sites.Read.All",
+      "method": "GET",
+      "calls": 5,
+      "ok": 5,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 620,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 10,
+      "permission": "Calendars.Read",
+      "method": "GET",
+      "calls": 6,
+      "ok": 6,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 442,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 12,
+      "permission": "Calendars.Read",
+      "method": "GET",
+      "calls": 2,
+      "ok": 2,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 845,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 14,
+      "permission": "BookingsAppointment.ReadWrite.All",
+      "method": "GET",
+      "calls": 2,
+      "ok": 2,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 774,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 17,
+      "permission": "Files.Read.All",
+      "method": "GET",
+      "calls": 5,
+      "ok": 5,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 794,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 18,
+      "permission": "Files.Read.All",
+      "method": "GET",
+      "calls": 6,
+      "ok": 6,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 311,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 19,
+      "permission": "Files.ReadWrite.All",
+      "method": "PUT",
+      "calls": 6,
+      "ok": 6,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 460,
+      "last_status": 201,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 21,
+      "permission": "Mail.Read",
+      "method": "GET",
+      "calls": 4,
+      "ok": 4,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 504,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 23,
+      "permission": "Mail.Read",
+      "method": "GET",
+      "calls": 5,
+      "ok": 5,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 849,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 26,
+      "permission": "Contacts.Read",
+      "method": "GET",
+      "calls": 4,
+      "ok": 4,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 349,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 27,
+      "permission": "MailboxSettings.Read",
+      "method": "GET",
+      "calls": 3,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 499,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 28,
+      "permission": "Sites.Read.All",
+      "method": "GET",
+      "calls": 5,
+      "ok": 5,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 571,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 29,
+      "permission": "Group.Read.All",
+      "method": "GET",
+      "calls": 2,
+      "ok": 2,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 838,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 30,
+      "permission": "Group.Read.All",
+      "method": "GET",
+      "calls": 4,
+      "ok": 3,
+      "rejected": 0,
+      "transient": 1,
+      "avg_ms": 787,
+      "last_status": 0,
+      "last_code": "timeout",
+      "last_at": "2026-11-30T14:43:44Z"
+    },
+    {
+      "endpoint": 34,
+      "permission": "Tasks.ReadWrite",
+      "method": "GET",
+      "calls": 6,
+      "ok": 6,
+      "rejected": 0,
+      "transient": 0,
+      "avg_ms": 324,
+      "last_status": 200,
+      "last_code": "",
+      "last_at": "2026-11-30T14:43:44Z"
+    }
+  ]
+}

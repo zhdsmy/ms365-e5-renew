@@ -1,0 +1,7 @@
+{
+  "rounds": 50,
+  "days": 3,
+  "defaults": { "rounds": 50, "days": 3 },
+  "min": { "rounds": 10, "days": 3 },
+  "max": { "rounds": 500, "days": 365 }
+}

@@ -1,0 +1,11 @@
+/bin/
+/dist/
+/web/dist/*
+!/web/dist/.gitkeep
+/web/node_modules/
+/config.yaml
+/state.json
+/ms365-e5-renew.db*
+*.secret
+.env
+/internal/graph/catalog.private.bin
